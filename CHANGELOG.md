@@ -1,5 +1,12 @@
 # @pgbeam/cli
 
+## 0.9.2
+
+### Patch Changes
+
+- Updated dependencies [0596b36]
+  - pgbeam@0.10.3
+
 ## 0.9.1
 
 ### Patch Changes
